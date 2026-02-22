@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Extractor Chat Instagram PRO (Gio & Fatima)",
+  "version": "1.0",
+  "description": "Extrae chat completo con Stickers, Horas y Emojis sin duplicados.",
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.instagram.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
